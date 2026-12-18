@@ -1,0 +1,6 @@
+{
+  "name": "چني — رحلة حب سينمائية",
+  "description": "رحلة تفاعلية سينمائية ثلاثية الأبعاد باللغة العربية مُهداة إلى چني.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
